@@ -4,9 +4,9 @@ const Razorpay = require("razorpay");
 const router = express.Router();
 const crypto = require("crypto");
 
-const Food = require("../models/Food");
-const Order = require("../models/Order");
-const Vendor = require("../models/Vendor");
+const Food = require("../models/food");
+const Order = require("../models/order");
+const Vendor = require("../models/vendor");
 const razorpay = new Razorpay({
   key_id: process.env.RAZORPAY_KEY_ID,
   key_secret: process.env.RAZORPAY_KEY_SECRET
