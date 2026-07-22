@@ -3,7 +3,17 @@ const fs = require("fs");
 
 const Train = require("./models/train");
 
-mongoose.connect("mongodb+srv://HERCULES:Vidyad1905@railaahar.d3qdmat.mongodb.net/?appName=RailAahar");
+require("dotenv").config();
+
+const mongoose = require("mongoose");
+const fs = require("fs");
+
+const Train = require("./models/train");
+
+mongoose
+  .connect(process.env.MONGO_URI)
+  .then(() => console.log("MongoDB Connected"))
+  .catch((err) => console.error(err));
 
 async function importData() {
 

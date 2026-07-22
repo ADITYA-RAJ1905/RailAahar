@@ -2,13 +2,13 @@ import { initializeApp } from "firebase/app";
 import { getAuth, GoogleAuthProvider } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCnjMOqBq7-e_oQv3oj163FpMnncvf7V9s",
-  authDomain: "railaahar-d3577.firebaseapp.com",
-  projectId: "railaahar-d3577",
-  storageBucket: "railaahar-d3577.firebasestorage.app",
-  messagingSenderId: "282220924899",
-  appId: "1:282220924899:web:d25f7765a35f0122e29ad6",
-  measurementId: "G-S861XLXS9E"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
 };
 
 const app = initializeApp(firebaseConfig);
